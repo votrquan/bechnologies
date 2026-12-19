@@ -8,7 +8,7 @@ type Props = {
   className?: string;
 };
 
-function isUsableSrc(src?: string | null) {
+function isUsableSrc(src?: string | null): src is string {
   return (
     !!src &&
     (src.startsWith("https://") ||
