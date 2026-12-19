@@ -5,9 +5,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { ChevronLeft, ChevronRight, Search, Zap } from "lucide-react";
+import ProductPhoto from "@/components/products/ProductPhoto";
 import {
   hongfaProducts,
   productCategories,
+  productDetailHref,
   type ProductCategoryId,
 } from "@/lib/products";
 import {
@@ -16,7 +18,7 @@ import {
   suppliers,
   type SupplierId,
 } from "@/lib/suppliers";
-import { productMenuBrands } from "@/lib/product-menu";
+import SkfCatalog from "@/components/products/SkfCatalog";
 
 const PAGE_SIZE = 12;
 
@@ -114,11 +116,6 @@ export default function ProductCatalog() {
     });
   }, [brand, category, query]);
 
-  const skfGroups = useMemo(() => {
-    if (brand !== "skf" && brand !== "all") return [];
-    return productMenuBrands.find((b) => b.id === "skf")?.links ?? [];
-  }, [brand]);
-
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const currentPage = Math.min(page, totalPages);
 
@@ -153,7 +150,6 @@ export default function ProductCatalog() {
   const showSkfGroups = brand === "all" || brand === "skf";
   const hongfaCats = getSupplierCategories("hongfa");
   const hongfaSupplier = getSupplier("hongfa");
-  const skfSupplier = getSupplier("skf");
 
   return (
     <div id="catalog">
@@ -356,10 +352,9 @@ export default function ProductCatalog() {
                 className="group flex flex-col overflow-hidden rounded-2xl bg-white border border-gray-100 hover:border-brand-navy/20 hover:shadow-xl hover:shadow-brand-navy/10 transition-all duration-300"
               >
                 <div className="relative h-44 bg-gradient-to-br from-brand-navy to-brand-navy-deep overflow-hidden">
-                  <Image
+                  <ProductPhoto
                     src={product.image}
                     alt={`${product.name} — ${product.type}`}
-                    fill
                     sizes="(max-width: 640px) 100vw, 33vw"
                     className="object-contain p-6 group-hover:scale-105 transition-transform duration-500"
                   />
@@ -398,21 +393,14 @@ export default function ProductCatalog() {
                     {product.description}
                   </p>
 
-                  {product.detailSlug ? (
-                    <Link
-                      href={`/product/${product.detailSlug}`}
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-brand-navy hover:text-brand-navy-mid transition-colors"
-                    >
-                      Xem thông số chi tiết
-                    </Link>
-                  ) : (
-                    <Link
-                      href={`/product/c/${product.id}`}
-                      className="inline-flex items-center gap-2 text-sm font-semibold text-brand-navy hover:text-brand-navy-mid transition-colors"
-                    >
-                      Xem chi tiết
-                    </Link>
-                  )}
+                  <Link
+                    href={productDetailHref(product)}
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-brand-navy hover:text-brand-navy-mid transition-colors"
+                  >
+                    {product.detailSlug
+                      ? "Xem thông số chi tiết"
+                      : "Xem chi tiết"}
+                  </Link>
                 </div>
               </article>
             ))}
@@ -504,63 +492,7 @@ export default function ProductCatalog() {
         </section>
       )}
 
-      {/* SKF section */}
-      {showSkfGroups && (
-        <section>
-          {brand === "all" && skfSupplier && (
-            <div className="flex flex-wrap items-center justify-between gap-3 mb-5 mt-8 pt-8 border-t border-gray-100">
-              <div className="flex items-center gap-3">
-                <div className="bg-white border border-gray-100 rounded-lg px-3 py-2">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={skfSupplier.logo}
-                    alt="SKF"
-                    className="h-6 w-auto object-contain"
-                  />
-                </div>
-                <div>
-                  <h3 className="text-lg font-bold text-brand-navy">SKF</h3>
-                  <p className="text-sm text-gray-500">{skfSupplier.title}</p>
-                </div>
-              </div>
-              <Link
-                href="/product?brand=skf#catalog"
-                className="text-sm font-semibold text-brand-navy hover:text-brand-navy-mid"
-              >
-                Chỉ xem SKF →
-              </Link>
-            </div>
-          )}
-
-          <p className="text-sm text-gray-500 mb-5">
-            {brand === "skf"
-              ? "Danh mục SKF đang được cập nhật — chọn nhóm sản phẩm bên dưới."
-              : "Nhóm sản phẩm SKF — trang chi tiết sẽ bổ sung dần."}
-          </p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {skfGroups.map((group) => (
-              <Link
-                key={group.href}
-                href={group.href}
-                className="group p-5 rounded-2xl bg-white border border-gray-100 hover:border-brand-navy/25 hover:shadow-lg transition-all"
-              >
-                <div className="relative h-28 mb-4 rounded-xl overflow-hidden bg-brand-surface">
-                  <Image
-                    src="/images/skf/skf-bearings.jpg"
-                    alt={group.label}
-                    fill
-                    className="object-contain p-4 group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-                <h3 className="font-bold text-brand-navy mb-1 group-hover:text-brand-navy-hover transition-colors">
-                  {group.label}
-                </h3>
-                <p className="text-xs text-gray-500">SKF · Sắp có trang chi tiết</p>
-              </Link>
-            ))}
-          </div>
-        </section>
-      )}
+      {showSkfGroups && <SkfCatalog showHeading={brand === "all"} />}
     </div>
   );
 }

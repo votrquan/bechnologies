@@ -315,3 +315,14 @@ export function getProductsByCategory(category: ProductCategoryId | "all") {
   if (category === "all") return hongfaProducts;
   return hongfaProducts.filter((p) => p.category === category);
 }
+
+export function productCategoryLabel(id: ProductCategoryId | "all") {
+  return productCategories.find((c) => c.id === id)?.label ?? "";
+}
+
+/** Rich spec page when one exists; otherwise the on-site catalog detail. */
+export function productDetailHref(product: Pick<ProductItem, "id" | "detailSlug">) {
+  return product.detailSlug
+    ? `/product/${product.detailSlug}`
+    : `/product/c/${product.id}`;
+}

@@ -2,12 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
-  ArrowLeft,
-  CheckCircle2,
-  FileText,
-  Zap,
-} from "lucide-react";
+import { ArrowLeft, CheckCircle2, Zap } from "lucide-react";
 import {
   getHongfaProductBySlug,
   getRelatedHongfaProducts,
@@ -115,28 +110,6 @@ export default async function ProductDetailPage({ params }: Props) {
               </Link>
             </div>
 
-            {product.docs.length > 0 && (
-              <div className="mt-8 p-5 rounded-2xl bg-brand-surface border border-gray-100">
-                <p className="text-sm font-bold text-brand-navy mb-3">
-                  Tài liệu
-                </p>
-                <ul className="space-y-2">
-                  {product.docs.map((doc) => (
-                    <li key={doc.href}>
-                      <a
-                        href={doc.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 text-sm text-brand-navy-mid hover:text-brand-navy"
-                      >
-                        <FileText size={14} />
-                        {doc.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
           </div>
         </div>
 

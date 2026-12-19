@@ -1,0 +1,413 @@
+{
+  "updatedAt": "2026-12-19T06:03:48.825Z",
+  "previousCount": 794,
+  "nextCount": 861,
+  "added": [
+    {
+      "id": "hflpc2-a-t",
+      "code": "HFLPC2-A-T",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-a-z",
+      "code": "HFLPC2-A-Z",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-b-gen2-t",
+      "code": "HFLPC2-B Gen2-T",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-b-gen2-z",
+      "code": "HFLPC2-B Gen2-Z",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-b-t",
+      "code": "HFLPC2-B-T",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-b-z",
+      "code": "HFLPC2-B-Z",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-c-t",
+      "code": "HFLPC2-C-T",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-c-z",
+      "code": "HFLPC2-C-Z",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-d-t",
+      "code": "HFLPC2-D-T",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-d-z",
+      "code": "HFLPC2-D-Z",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hfuc6-c",
+      "code": "HFUC6-C",
+      "listSlug": "control-gear"
+    },
+    {
+      "id": "hfuc6-d",
+      "code": "HFUC6-D",
+      "listSlug": "control-gear"
+    },
+    {
+      "id": "hfe82v-600d",
+      "code": "HFE82V-600D",
+      "listSlug": "dc-relay"
+    },
+    {
+      "id": "hpa1038-1000vdc",
+      "code": "HPA1038 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpa1085-1500vdc",
+      "code": "HPA1085 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpa1451-1500vdc",
+      "code": "HPA1451 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe220-850vdc",
+      "code": "HPE220 850Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe223-1000vdc",
+      "code": "HPE223 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe225-1500vdc",
+      "code": "HPE225 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe226-1500vdc",
+      "code": "HPE226 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe241-500vdc",
+      "code": "HPE241 500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe243-1000vdc",
+      "code": "HPE243 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe301-500vdc",
+      "code": "HPE301 500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe302-850vdc",
+      "code": "HPE302 850Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe303-1000vdc",
+      "code": "HPE303 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe312-800vdc",
+      "code": "HPE312 800Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe313-1000vdc",
+      "code": "HPE313 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe502-1500vdc",
+      "code": "HPE502 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe503-1500vdc",
+      "code": "HPE503 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe504-1000vdc",
+      "code": "HPE504 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe504-1250vac",
+      "code": "HPE504 1250Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe505-1500vdc",
+      "code": "HPE505 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe506-1500vdc",
+      "code": "HPE506 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe506-4b-1500vdc",
+      "code": "HPE506-4B 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe508-1000vdc",
+      "code": "HPE508 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe508-1250vac",
+      "code": "HPE508 1250Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe509-1500vdc",
+      "code": "HPE509 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe511-250vdc",
+      "code": "HPE511 250Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe513-500vdc",
+      "code": "HPE513 500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe513-2-500vdc",
+      "code": "HPE513-2 500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe515-1000vdc",
+      "code": "HPE515 1000Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe516-1500vdc",
+      "code": "HPE516 1500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe531-380vac",
+      "code": "HPE531 380Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe531-500vac",
+      "code": "HPE531 500Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe531-690vac",
+      "code": "HPE531 690Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe532-800vac",
+      "code": "HPE532  800Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe533-500vac",
+      "code": "HPE533 500Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe533-690vac",
+      "code": "HPE533 690Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe535-4c-500vac",
+      "code": "HPE535-4C  500Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe538-1000vac",
+      "code": "HPE538  1000Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe566-500vdc",
+      "code": "HPE566 500Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe611-690vac",
+      "code": "HPE611  690Vac",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hpe611-750vdc",
+      "code": "HPE611  750Vdc",
+      "listSlug": "electrical-fuse"
+    },
+    {
+      "id": "hf163f-l-2",
+      "code": "HF163F-L",
+      "listSlug": "latching-relay"
+    },
+    {
+      "id": "hf163f-l16-2",
+      "code": "HF163F-L16",
+      "listSlug": "latching-relay"
+    },
+    {
+      "id": "hcad",
+      "code": "HCAD",
+      "listSlug": "power-electronic-capacitor"
+    },
+    {
+      "id": "hf115f-2",
+      "code": "HF115F",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf115f-a-2",
+      "code": "HF115F-A",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf115fk-2",
+      "code": "HF115FK",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf115fp-2",
+      "code": "HF115FP",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf118f-2",
+      "code": "HF118F",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf118fk-2",
+      "code": "HF118FK",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf140ff-2",
+      "code": "HF140FF",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf14ff-2",
+      "code": "HF14FF",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf14fw-2",
+      "code": "HF14FW",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf197f-200",
+      "code": "HF197F-200",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf242f",
+      "code": "HF242F",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf41f-2",
+      "code": "HF41F",
+      "listSlug": "power-relay"
+    },
+    {
+      "id": "hf49fd-2",
+      "code": "HF49FD",
+      "listSlug": "power-relay"
+    }
+  ],
+  "removed": [
+    {
+      "id": "hflpc2-tw",
+      "code": "HFLPC2-TW",
+      "listSlug": "circular-power-connector"
+    },
+    {
+      "id": "hflpc2-zf",
+      "code": "HFLPC2-ZF",
+      "listSlug": "circular-power-connector"
+    }
+  ],
+  "addedTotal": 69,
+  "removedTotal": 2,
+  "changedCount": 741,
+  "byGroup": {
+    "relays": {
+      "before": 478,
+      "after": 494
+    },
+    "electronic-module": {
+      "before": 18,
+      "after": 18
+    },
+    "low-voltage": {
+      "before": 42,
+      "after": 44
+    },
+    "mv-lv-devices": {
+      "before": 14,
+      "after": 14
+    },
+    "connectors": {
+      "before": 117,
+      "after": 125
+    },
+    "film-capacitors": {
+      "before": 32,
+      "after": 33
+    },
+    "current-sensor": {
+      "before": 21,
+      "after": 21
+    },
+    "fuse": {
+      "before": 2,
+      "after": 42
+    },
+    "vacuum-interrupter": {
+      "before": 44,
+      "after": 44
+    },
+    "automation": {
+      "before": 26,
+      "after": 26
+    },
+    "others": {
+      "before": 0,
+      "after": 0
+    }
+  }
+}

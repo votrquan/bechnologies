@@ -1,5 +1,5 @@
-import { productMenuBrands } from "@/lib/product-menu";
 import { hongfaProducts, productCategories } from "@/lib/products";
+import { getSkfTopGroups, skfProducts } from "@/lib/skf-products";
 
 export type SupplierId = "hongfa" | "skf";
 
@@ -52,7 +52,7 @@ export const suppliers: SupplierInfo[] = [
     image: "/images/skf/skf-hero.jpg",
     tags: ["Vòng bi", "Phớt", "Bôi trơn", "Bảo trì", "Giám sát"],
     href: "/product?brand=skf",
-    productCount: 0,
+    productCount: skfProducts.length,
   },
 ];
 
@@ -65,13 +65,10 @@ export function getSupplierCategories(brand: SupplierId) {
   if (brand === "hongfa") {
     return productCategories.filter((c) => c.id !== "all");
   }
-  const skf = productMenuBrands.find((b) => b.id === "skf");
-  return (
-    skf?.links.map((l) => ({
-      id: l.href.replace("/product/c/", ""),
-      label: l.label,
-      description: l.label,
-      href: l.href,
-    })) ?? []
-  );
+  return getSkfTopGroups().map((group) => ({
+    id: group.slug,
+    label: group.name,
+    description: group.description || group.name,
+    href: `/product/skf/${group.slug}`,
+  }));
 }

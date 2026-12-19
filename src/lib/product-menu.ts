@@ -11,14 +11,10 @@ export type ProductMenuBrand = {
   links: ProductMenuLink[];
 };
 
-/** Đường dẫn local cho danh mục chưa có trang chi tiết → 404 */
-function soon(slug: string) {
-  return `/product/c/${slug}`;
-}
-
 /**
  * Mega menu Sản phẩm — 2 nhà phân phối: SKF & HongFa.
  * HongFa: toàn bộ danh mục từ hongfa.com/vi/product → /product?brand=hongfa&cat=…
+ * SKF: nhóm đang hiển thị trên skf.com/vn/products.
  */
 export const productMenuBrands: ProductMenuBrand[] = [
   {
@@ -26,15 +22,15 @@ export const productMenuBrands: ProductMenuBrand[] = [
     label: "SKF",
     href: "/product?brand=skf",
     links: [
-      { label: "Bearings", href: soon("skf-bearings") },
-      { label: "Mounted bearings & housings", href: soon("skf-mounted-bearings") },
-      { label: "Seals", href: soon("skf-seals") },
-      { label: "Lubrication systems", href: soon("skf-lubrication") },
-      { label: "Lubricants", href: soon("skf-lubricants") },
-      { label: "Maintenance products", href: soon("skf-maintenance") },
-      { label: "Power transmission", href: soon("skf-power-transmission") },
-      { label: "Condition monitoring", href: soon("skf-condition-monitoring") },
-      { label: "Test & measuring", href: soon("skf-test-measuring") },
+      { label: "Ổ lăn/Vòng bi", href: "/product/skf/bearings" },
+      { label: "Phớt chặn dầu", href: "/product/skf/seals" },
+      { label: "Bôi trơn", href: "/product/skf/lubrication-management" },
+      { label: "Sản phẩm bảo trì", href: "/product/skf/maintenance-products" },
+      { label: "Truyền lực", href: "/product/skf/power-transmission" },
+      {
+        label: "Theo dõi tình trạng",
+        href: "/product/skf/condition-monitoring-systems",
+      },
     ],
   },
   {
